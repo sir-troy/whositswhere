@@ -3,6 +3,13 @@ window.USEFUL_VERSION_LOG = {
   "app": "Who Sits Where",
   "entries": [
     {
+      "version": "1.1",
+      "date": "2027-01-01",
+      "notes": [
+        "Five short steps, one at a time: event, guests, room, seats, print"
+      ]
+    },
+    {
       "version": "1.0",
       "date": "2026-12-31",
       "notes": [

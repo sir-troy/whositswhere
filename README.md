@@ -8,7 +8,7 @@ Who Sits Where makes a seating plan for an event. It draws the room, the tables 
 
 ## How to use
 
-1. Press New and give a rough number of guests to get a room with tables, or add the tables one by one.
+1. Give a rough number of guests to get a room with tables, or add the tables one by one.
 2. Paste your guest list, one name per line. A group and a note can follow after a comma.
 3. Drag guests to chairs, write down who sits with whom, and press Seat the rest for me.
 4. Print, download a PDF or a list for Excel, or open At the door on the day itself.
